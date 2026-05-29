@@ -47,7 +47,7 @@ WebDriver Manager
 -------------------------------------------------------------------
 Installation
 Clone the repository:
-git clone https://github.com/your-username/dte-maharashtra-scraper.git
+git clone https://github.com/Shrikrishna-dhebe-12 /dte-maharashtra-scraper.git
 Move into the project directory:
 cd dte-maharashtra-scraper
 Install dependencies:
